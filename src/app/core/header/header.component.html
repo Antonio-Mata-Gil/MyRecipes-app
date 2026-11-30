@@ -1,6 +1,11 @@
 <ion-header>
-  <ion-toolbar>
-    <ion-title size="small" class="title-header">Busca una receta</ion-title>
+  <ion-toolbar class="header-toolbar">
+    <div class="toolbar-content">
+      <ion-title size="small" class="title-header">Busca una receta</ion-title>
+      <ion-button fill="clear" aria-label="Cerrar sesión" (click)="logout()">
+        <ion-icon name="log-out-outline" slot="icon-only" class="logout-icon"></ion-icon>
+      </ion-button>
+    </div>
   </ion-toolbar>
   <ion-toolbar>
     <ion-searchbar placeholder="Buscar" animated (click)="goToSearch()" (ionChange)="onFilterTextChanged($event)"></ion-searchbar>
