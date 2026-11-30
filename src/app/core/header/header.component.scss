@@ -4,11 +4,28 @@
     margin: auto;
     width: 95%;
   }
+
+  .header-toolbar {
+    --padding-start: 0;
+    --padding-end: 0;
+  }
+
+  .toolbar-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+  }
+
+  .logout-icon {
+    color: #000;
+  }
   
   .title-header {
     font-size: 1.5rem;
     font-weight: 700;
-    padding-inline: 10px
+    padding-inline: 10px;
+    position: relative;
   }
   
 
