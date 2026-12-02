@@ -63,6 +63,9 @@ yarn-error.log
 testem.log
 /typings
 
+# Environment configuration
+/src/environments/
+
 # System files
 .DS_Store
 Thumbs.db
