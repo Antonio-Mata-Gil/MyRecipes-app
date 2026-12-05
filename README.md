@@ -18,7 +18,12 @@ cd MyRecipes-app
 npm install
 ```
 
-La aplicación utiliza Firebase. Antes de compilar, comprueba que la configuración Firebase necesaria para este proyecto esté disponible en los archivos de entorno de `src/environments/`.
+La aplicación utiliza Firebase. Antes de compilar, copia la carpeta `environments` en la raíz de `src/`. Debe contener estos dos archivos:
+
+- `environment.ts`
+- `environment.prod.ts`
+
+Ambos archivos deben contener las variables de entorno con la configuración de Firebase necesaria para el proyecto.
 
 ## Ejecutar en el navegador
 
